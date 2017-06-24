@@ -1,12 +1,13 @@
-minc working direcotry contains followings
+minc gets --tempdir(-t) option with WORKDIR, which has below files and directories.
 
-|file/dir |type|description                    |
-|---------|----|-------------------------------|
-|pid      |file|PID of container's init process|
-|root     |dir |Container's rootdir mountpoint |
-|storage  |dir |overlayfs upper layer directory|
-|work     |dir |overlayfs working directory    |
-|run.sh   |file|startup script for ermine      |
-|ipv4     |file|Assigned IP address (IPv4)     |
-|portmap  |file|Assigned port(s)               |
+|file/dir |type|description                    |option|
+|---------|----|-------------------------------|------|
+|pid      |file|PID of container's init process|always|
+|root     |dir |Container's rootdir mountpoint |always|
+|storage  |dir |overlayfs upper layer directory|always|
+|work     |dir |overlayfs working directory    |always|
+|run.sh   |file|startup script for ermine      |--qemu|
+|ipv4     |file|Assigned IP address (IPv4)     |--net |
+|portmap  |file|Assigned port(s)               |--port|
 
+--keep option keeps these files after exiting container, but pid file will be removed after exit.
