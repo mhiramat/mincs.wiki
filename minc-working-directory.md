@@ -6,6 +6,7 @@ minc gets --tempdir(-t) option with WORKDIR, which has below files and directori
 |root     |dir |Container's rootdir mountpoint |always|
 |storage  |dir |overlayfs upper layer directory|always|
 |work     |dir |overlayfs working directory    |always|
+|settings |file|Setting container parameters   |always|
 |run.sh   |file|startup script for ermine      |--qemu|
 |ipv4     |file|Assigned IP address (IPv4)     |--net |
 |portmap  |file|Assigned port(s)               |--port|
