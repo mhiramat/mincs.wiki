@@ -9,5 +9,8 @@ minc gets --tempdir(-t) option with WORKDIR, which has below files and directori
 |run.sh   |file|startup script for ermine      |--qemu|
 |ipv4     |file|Assigned IP address (IPv4)     |--net |
 |portmap  |file|Assigned port(s)               |--port|
+|log      |file|Container command output(s)    |--background|
+|debug    |file|debug output when run in background|--background|
+
 
 --keep option keeps these files after exiting container, but pid file will be removed after exit.
