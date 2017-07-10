@@ -1,3 +1,5 @@
+# Installation HOWTO
+
 As written in README.md, install.sh is all what you need. However, there are some options which is not clearly explained (yet). So, here shows what each options does.
 
 ## Normal Install
@@ -24,3 +26,10 @@ Note that if you installed MINCS under /usr or any other directory, you need to 
 
 `install.sh` also supports stopping mincbr0 network bridge and iptable rules. If you would NOT like to keep it on your network, you can stop it by `./install.sh --stop-mincbr`.
 
+# Installation Size
+
+|type|size|
+|--|--|
+|normal|~80KB|
+|minimal|~32KB|
+|ermine(all)|~30MB|
