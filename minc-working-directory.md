@@ -12,6 +12,8 @@ minc gets --tempdir(-t) option with WORKDIR, which has below files and directori
 |portmap  |file|Assigned port(s)               |--port|
 |log      |file|Container command output(s)    |--background|
 |debug    |file|debug output when run in background|--background|
+|criu     |dir |container checkpinting image   |badger|
+|criu.log |file|criu logging output            |badger|
 
 
 --keep option keeps these files after exiting container, but pid file will be removed after exit.
